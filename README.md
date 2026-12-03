@@ -7,7 +7,7 @@ I am an Associate Professor at [Princeton ORFE](https://orfe.princeton.edu/) (an
 
 I am one of the co-organizers of the [Princeton Probability Seminar](https://www.math.princeton.edu/events/seminars/probability-seminar) and the [alg-ML seminar](https://princeton-alg-ml.github.io).
 
-I am an advisor at [Mithril](https://mithril.ai), [Logical Intelligence](https://logicalintelligence.com), [Lumos Health](https://www.projectlumos.org), and [9D Labs](https://www.9dlabs.xyz).
+I am an advisor at [Mithril](https://mithril.ai), [Logical Intelligence](https://logicalintelligence.com), [Lumos Health](https://www.projectlumos.org), [9D Labs](https://www.9dlabs.xyz), and [Protogon AI](https://protogon.ai). 
 
 **Funding**: I am grateful to be supported by a 2024 Sloan Fellowship in Mathematics, NSF CAREER grant DMS-2143754, and NSF grant DMS-2133806, and DARPA AIQ grant (HR001124S0029).
 
