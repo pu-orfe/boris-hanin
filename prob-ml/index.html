@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probability for Modern Machine Learning</title>
-<meta name="description" content="Graduate probability course, Princeton Fall 2026 — 22 sessions from Gaussians to diffusion models.">
+<meta name="description" content="Graduate probability course, Princeton Fall 2026 — 23 sessions from Gaussians to diffusion models.">
 <style>*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}img,svg{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -186,8 +186,8 @@ p{max-width:38rem}
 
   <div class="vitals">
     <span><b>MW 10:40–12:00</b></span>
-    <span><b>22</b> sessions</span>
-    <span>Sep 2 – Dec 2</span>
+    <span><b>23</b> sessions</span>
+    <span>Sep 2 – Dec 7</span>
     <span>No measure theory</span>
   </div>
 </header>
@@ -196,7 +196,7 @@ p{max-width:38rem}
   <h2>The course</h2>
   <p class="sub">A graduate probability course built out of <em>tools and examples</em> rather than a slow development of the foundations.</p>
 
-  <p>Twenty-two sessions, in two modules. Each one is organized around a technique worth owning &mdash; Lindeberg swapping, Stein&rsquo;s method, Wick&rsquo;s theorem, the resolvent, Gaussian integration by parts &mdash; and around an example that shows what the technique is for. A substantial part of that second half is modern machine learning: wide networks at initialization, kernel regression, the spectrum of a Gaussian random matrix, the maxima of Gaussian processes, stochastic gradient descent, and diffusion models.</p>
+  <p>Twenty-three sessions, in two modules. Each one is organized around a technique worth owning &mdash; Lindeberg swapping, Stein&rsquo;s method, Wick&rsquo;s theorem, the resolvent, Gaussian integration by parts &mdash; and around an example that shows what the technique is for. A substantial part of that second half is modern machine learning: wide networks at initialization, kernel regression, the spectrum of a Gaussian random matrix, the maxima of Gaussian processes, stochastic gradient descent, and diffusion models.</p>
 
   <p><b>No measure theory.</b> Nothing is assumed beyond linear algebra, multivariable calculus and an undergraduate probability course. Where a standard fact from analysis is needed &mdash; Fourier inversion, the spectral theorem &mdash; it is quoted honestly and marked as such in the notes.</p>
 
@@ -258,9 +258,9 @@ p{max-width:38rem}
 <section class="module">
   <div class="mod-head">
     <span class="mod-title">Module II &middot; Dynamics and Diffusion</span>
-    <span class="mod-meta">10 sessions &middot; Oct 26 &ndash; Dec 2</span>
+    <span class="mod-meta">11 sessions &middot; Oct 26 &ndash; Dec 7</span>
   </div>
-  <p class="note">Notes for each block are linked as the block begins; solutions are posted once the block is finished. The handwritten notes continue in <a href="hand-notes.pdf">hand-notes.pdf</a>.</p>
+  <p class="note">Notes for each block are linked as the block begins; solutions are posted once the block is finished. The handwritten notes continue in <a href="hand-notes.pdf">hand-notes.pdf</a>. The whole course, every definition and theorem on seven pages: <a href="course-review.pdf">course-review.pdf</a>.</p>
 
   <div class="ses"><span class="ses-n">1</span><span class="ses-d">Oct 26</span><details class="ses-x"><summary>Martingales: conditional expectation and definitions</summary><ul><li>L&sup2; and orthogonal projection, recalled; conditional expectation and its rules; the freezing lemma</li><li>Filtrations, martingales, and orthogonal increments</li><li>Examples: sums, Doob martingales, likelihood ratios, P&oacute;lya&#39;s urn, stochastic gradient descent</li></ul></details><span class="ses-m"><a href="lectures-12-15.pdf">notes</a><i>·</i><a href="solutions-12-15.pdf">solutions</a></span></div>
   <div class="ses"><span class="ses-n">2</span><span class="ses-d">Oct 28</span><details class="ses-x"><summary>Martingales: stopping</summary><ul><li>The Doob decomposition and quadratic variation; martingale transforms</li><li>Stopping times and optional stopping; gambler&#39;s ruin, the biased walk, Wald&#39;s identities</li><li>Doob&#39;s upcrossing inequality; Ville&#39;s inequality</li></ul></details><span class="ses-m"><a href="lectures-12-15.pdf">notes</a><i>·</i><a href="solutions-12-15.pdf">solutions</a></span></div>
@@ -269,10 +269,11 @@ p{max-width:38rem}
   <div class="ses"><span class="ses-n">5</span><span class="ses-d">Nov 9</span><details class="ses-x"><summary>SGD: stochastic approximation</summary><ul><li>The one-step recursion; constant steps and the noise floor</li><li>The Robbins&ndash;Monro rate 1/n; least mean squares</li><li>The Robbins&ndash;Monro conditions and the ODE picture</li></ul></details><span class="ses-m"><a href="lectures-16-17.pdf">notes</a><i>·</i><a href="solutions-16-17.pdf">solutions</a></span></div>
   <div class="ses"><span class="ses-n">6</span><span class="ses-d">Nov 11</span><details class="ses-x"><summary>SGD: fluctuations and averaging</summary><ul><li>Asymptotic normality of the iterates by the martingale CLT</li><li>Polyak&ndash;Ruppert averaging attains the efficient variance</li><li>High-probability bounds along the trajectory by Freedman</li></ul></details><span class="ses-m"><a href="lectures-16-17.pdf">notes</a><i>·</i><a href="solutions-16-17.pdf">solutions</a></span></div>
   <div class="ses"><span class="ses-n">7</span><span class="ses-d">Nov 16</span><details class="ses-x"><summary>Langevin dynamics: sampling by noisy gradient descent</summary><ul><li>The unadjusted Langevin algorithm; integration by parts against e<sup>&minus;U</sup> and why e<sup>&minus;U</sup> is the equilibrium</li><li>The Gaussian target exactly; SGD as sampling from a Gibbs measure</li><li>Contraction by coupling; convergence, and the discretization bias</li><li>What fails without strong convexity, and how smoothing fixes it</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
-  <div class="ses"><span class="ses-n">8</span><span class="ses-d">Nov 18</span><details class="ses-x"><summary>Diffusion models: the forward process and Tweedie&#39;s formula</summary><ul><li>Noising as Langevin dynamics for a quadratic potential; a Gaussian channel applied repeatedly</li><li>Tweedie&#39;s formula from integration by parts</li><li>Denoising as score estimation</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
+  <div class="ses"><span class="ses-n">8</span><span class="ses-d">Nov 18</span><details class="ses-x"><summary>Diffusion models: the forward process and Tweedie&#39;s formula</summary><ul><li>Noising as Langevin dynamics for a quadratic potential; a Gaussian channel applied repeatedly</li><li>Tweedie&#39;s formula from integration by parts</li><li>Denoising as score estimation; the score learned by regression</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
   <div class="ses"><span class="ses-n">&ndash;</span><span class="ses-d">Nov 23</span><details class="ses-x"><summary>No class</summary><ul><li>Thanksgiving week</li></ul></details></div>
-  <div class="ses"><span class="ses-n">9</span><span class="ses-d">Nov 30</span><details class="ses-x"><summary>Diffusion models: reversal and score matching</summary><ul><li>The reverse of a Gaussian step, and the score as its drift</li><li>Denoising score matching; the DDPM objective</li><li>Ancestral sampling</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
-  <div class="ses"><span class="ses-n">10</span><span class="ses-d">Dec 2</span><details class="ses-x"><summary>Diffusion models: guarantees, the variational bound, and the close</summary><ul><li>The chain rule for relative entropy and the error of the sampler</li><li>The ELBO</li><li>The heat equation and the Gaussian as its kernel; relative entropy across the course</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
+  <div class="ses"><span class="ses-n">9</span><span class="ses-d">Nov 30</span><details class="ses-x"><summary>Diffusion models: reversing the forward process</summary><ul><li>The reverse step given the data, by Gaussian conditioning; the reverse kernel as a mixture</li><li>Exact mean and covariance of the reverse kernel from Tweedie&#39;s formula; the DDPM sampler</li><li>The sampler as Langevin on the learned score plus transport; Anderson&#39;s theorem; the probability-flow ODE</li><li>Bayes for scores: conditional generation, guidance, inpainting</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
+  <div class="ses"><span class="ses-n">10</span><span class="ses-d">Dec 2</span><details class="ses-x"><summary>The Kac&ndash;Rice formula</summary><ul><li>Counting the zeros of a random function: the general formula for Gaussian fields</li><li>Kac&#39;s counting formula and the one-dimensional derivation; the zero density of a Gaussian process</li><li>Kac and Kostlan polynomials: (2/&pi;) log n versus &radic;n real zeros</li><li>Critical points of a random landscape</li></ul></details><span class="ses-m"><a href="lectures-18-21.pdf">notes</a></span></div>
+  <div class="ses"><span class="ses-n">11</span><span class="ses-d">Dec 7</span><details class="ses-x"><summary>The course in review</summary><ul><li>Twenty-one lectures, six techniques, one distribution</li><li>Every definition, theorem and formula the course rests on, and the threads that connect them</li></ul></details><span class="ses-m"><a href="course-review.pdf">review</a></span></div>
 </section>
 
 </div>
